@@ -1,0 +1,13 @@
+Taylor Reed
+taylor.reed@example.test | 555-010-3199
+
+Machine Learning Engineer
+PhD in Computational Biology
+
+Research Scientist | Meridian Labs | Mar 2017 - Dec 2022
+Machine Learning Engineer | Meridian Labs | Jan 2023 - Present
+Designed deep learning and NLP systems with PyTorch, TensorFlow, and Python.
+Published research and mentored a team; analyzed large biological datasets.
+
+Skills: Python, machine learning, deep learning, NLP, PyTorch, TensorFlow,
+scikit-learn, pandas, SQL, statistics, leadership.

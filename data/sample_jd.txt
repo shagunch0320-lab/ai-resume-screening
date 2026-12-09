@@ -1,0 +1,10 @@
+Senior Data Scientist
+
+We are looking for a data scientist with a Master's degree in computer science,
+statistics, or a related field and at least 5 years of professional experience.
+
+Required skills: Python, machine learning, SQL, pandas, scikit-learn, AWS,
+natural language processing, data visualization, and communication.
+
+You will build and evaluate machine-learning models, develop data pipelines,
+and communicate measurable recommendations to product and engineering teams.

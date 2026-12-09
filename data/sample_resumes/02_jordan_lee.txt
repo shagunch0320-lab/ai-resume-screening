@@ -1,0 +1,12 @@
+Jordan Lee
+jordan.lee@example.test | +1 555 010 7788
+
+Software Engineer
+Bachelor of Science in Software Engineering
+
+Software Engineer | Northstar Apps | 2020 - Present
+Developed backend services in Java, Python, PostgreSQL, and Docker.
+Built CI pipelines and REST APIs; collaborated with design and product teams.
+Four years of professional experience delivering reliable web applications.
+
+Skills: Java, Python, PostgreSQL, Docker, Kubernetes, Git, REST API, teamwork.

@@ -1,0 +1,13 @@
+Riley Quinn
+riley.quinn@example.test | +1 555 010 9534
+
+Data Engineer
+Bachelor's degree in Information Systems
+
+Data Engineer | Cloud Harbor | Feb 2020 - Present
+Built ETL and streaming pipelines with Python, Spark, Kafka, and Airflow.
+Managed Snowflake and AWS infrastructure; improved data reliability.
+Five years of experience in cloud data engineering and analytics.
+
+Skills: Python, SQL, AWS, Apache Spark, Apache Kafka, Apache Airflow,
+Snowflake, Docker, Terraform, data engineering, communication.

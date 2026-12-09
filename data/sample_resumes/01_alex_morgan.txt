@@ -1,0 +1,14 @@
+Alex Morgan
+alex.morgan@example.test | +1 (555) 010-2040
+
+Senior Data Scientist
+Master of Science in Computer Science
+
+Professional Experience
+Data Scientist | Acme Analytics | Jan 2019 - Present
+Built Python and scikit-learn machine learning models using pandas and SQL.
+Delivered NLP classification systems on AWS and presented results to stakeholders.
+Created dashboards and visualizations to guide product decisions.
+
+Skills: Python, machine learning, SQL, pandas, scikit-learn, AWS, NLP,
+data visualization, communication, Docker.

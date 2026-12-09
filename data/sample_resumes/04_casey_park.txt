@@ -1,0 +1,13 @@
+Casey Park
+casey.park@example.test | +1 555 010 6621
+
+Business Intelligence Analyst
+Diploma in Business Analytics
+
+Business Analyst | Bright Retail | 2018 - 2022
+BI Analyst | Bright Retail | 2022 - Present
+Created Power BI reports and SQL data models for retail operations.
+Used Excel and Tableau to monitor sales and present monthly forecasts.
+
+Skills: SQL, Power BI, Excel, Tableau, data analysis, data visualization,
+communication, business analysis, reporting.
