@@ -1,1 +1,1 @@
-"""Backend modules for the AI Resume Screening System."""
+"""Backend modules for ShortlistAI."""

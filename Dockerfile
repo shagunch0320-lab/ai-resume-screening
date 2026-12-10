@@ -5,6 +5,9 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     HF_HUB_DISABLE_TELEMETRY=1
 
 WORKDIR /app
+LABEL org.opencontainers.image.title="ShortlistAI" \
+      org.opencontainers.image.description="Local AI-powered resume screening application"
+
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .

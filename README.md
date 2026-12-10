@@ -1,9 +1,9 @@
-# AI Resume Screening System
+# ShortlistAI
 
-A local Streamlit decision-support application that compares a single job
-description with multiple PDF, DOCX, and TXT resumes. It extracts structured
-candidate information, scores candidates against the job requirements, explains
-the score components, and exports a ranked shortlist.
+ShortlistAI is a local Streamlit decision-support application that compares a
+single job description with multiple PDF, DOCX, and TXT resumes. It extracts
+structured candidate information, scores candidates against the job
+requirements, explains the score components, and exports a ranked shortlist.
 
 ## Requirements and setup
 
@@ -28,8 +28,8 @@ is submitted to an external inference service.
 ### Docker
 
 ```bash
-docker build -t ai-resume-screening .
-docker run --rm -p 8501:8501 ai-resume-screening
+docker build -t shortlistai .
+docker run --rm -p 8501:8501 shortlistai
 ```
 
 ## Using the application

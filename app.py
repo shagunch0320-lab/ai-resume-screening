@@ -1,4 +1,4 @@
-"""Streamlit user interface for the AI Resume Screening System."""
+"""Streamlit user interface for ShortlistAI."""
 
 from __future__ import annotations
 
@@ -16,8 +16,9 @@ from src.utils import csv_bytes, excel_bytes
 
 def main() -> None:
     """Render the recruiter screening page."""
-    st.set_page_config(page_title="AI Resume Screening", page_icon="📄", layout="wide")
-    st.title("AI Resume Screening System")
+    st.set_page_config(page_title="ShortlistAI", page_icon="📄", layout="wide")
+    st.title("ShortlistAI")
+    st.caption("Rank the right candidates first.")
     st.caption("A local decision-support tool for comparing resumes with one job description.")
 
     with st.sidebar:
