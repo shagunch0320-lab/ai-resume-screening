@@ -1,9 +1,13 @@
 # ShortlistAI
 
-ShortlistAI is a local Streamlit decision-support application that compares a
-single job description with multiple PDF, DOCX, and TXT resumes. It extracts
-structured candidate information, scores candidates against the job
-requirements, explains the score components, and exports a ranked shortlist.
+**Rank the right candidates first.**
+
+ShortlistAI is a Streamlit decision-support application that compares a single
+job description with multiple PDF, DOCX, and TXT resumes. It extracts structured
+candidate information, scores candidates against the job requirements, explains
+the score components, and exports a ranked shortlist.
+
+**Live demo:** https://shortlist-ai-2005.streamlit.app
 
 ## Requirements and setup
 
